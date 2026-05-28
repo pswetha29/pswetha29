@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi there 👋 I'm Swetha
 
-<!--
-**pswetha29/pswetha29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student  
+💻 Aspiring Software Engineer  
+🤖 Interested in AI, ML, and Web Development  
+🔐 Cybersecurity & Network Security Enthusiast  
+🚀 Building Real-World Projects with Python and Flask  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+- Python
+- Flask
+- HTML/CSS
+- Machine Learning
+- Git & GitHub
+- SQL
+
+---
+
+## 🚀 Featured Projects
+
+### 🔐 Home Network Vulnerability Scanner
+Python-based cybersecurity project with:
+- Network vulnerability scanning
+- Risk analysis
+- Flask web interface
+- Analytics dashboard
+- PDF report generation
+
+👉 Repository:
+https://github.com/pswetha29/home-network-vulnerability-scanner
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/pswetha29
+
+---
+
+⭐ Always learning and building new things!
